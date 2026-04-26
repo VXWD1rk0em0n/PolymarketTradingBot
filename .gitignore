@@ -1,0 +1,9 @@
+.venv/
+__pycache__/
+*.pyc
+.env
+bot_state.sqlite3
+*.sqlite3
+sample_data/*.live.json
+src/*.egg-info/
+src/**/*.egg-info/

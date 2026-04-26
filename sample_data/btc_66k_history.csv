@@ -1,0 +1,5 @@
+timestamp,reference_price,threshold_price,market_prob,question,end_date
+2026-04-22T00:00:15Z,76359.825,66000.0,0.9925,"Will the price of Bitcoin be above $66,000 on April 26?",2026-04-26T16:00:00Z
+2026-04-23T00:00:17Z,78215.845,66000.0,0.997,"Will the price of Bitcoin be above $66,000 on April 26?",2026-04-26T16:00:00Z
+2026-04-24T00:00:31Z,78310.9,66000.0,0.997,"Will the price of Bitcoin be above $66,000 on April 26?",2026-04-26T16:00:00Z
+2026-04-25T00:00:15Z,77465.605,66000.0,0.9995,"Will the price of Bitcoin be above $66,000 on April 26?",2026-04-26T16:00:00Z
